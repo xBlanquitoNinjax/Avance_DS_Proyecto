@@ -1,0 +1,24 @@
+.auth-tabs-header {
+    display: flex;
+    border-radius: 999px;
+    padding: 0.15rem;
+    background: #050711;
+    border: 1px solid #1d2435;
+    margin-bottom: 1.4rem;
+}
+
+.auth-tab-btn {
+    flex: 1;
+    border-radius: 999px;
+    padding: 0.55rem 0.3rem;
+    font-size: 0.9rem;
+    border: none;
+    background: transparent;
+    color: #a0a3b1;
+    cursor: pointer;
+}
+
+.auth-tab-btn.active {
+    background: linear-gradient(135deg, #ff7a1a, #ffb36b);
+    color: #111;
+}
